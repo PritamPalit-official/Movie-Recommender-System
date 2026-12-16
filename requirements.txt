@@ -9,3 +9,4 @@ jupyter>=1.0.0
 notebook>=6.5.0
 jupytext>=1.15.0
 PyPDF2>=3.0.0
+streamlit>=1.32.0
