@@ -15,6 +15,8 @@
 
 ---
 
+
+**Live Streamlit App:** [https://pritampalit-official-movie-recommender-system-app-451hpb.streamlit.app/](https://pritampalit-official-movie-recommender-system-app-451hpb.streamlit.app/)
 </div>
 
 ## 📑 Table of Contents
